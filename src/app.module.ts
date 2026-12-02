@@ -5,6 +5,7 @@ import { MongooseModule } from '@nestjs/mongoose';
 
 import { PokemonModule } from './pokemon/pokemon.module.js';
 import { CommonModule } from './common/common.module.js';
+import { SeedModule } from './seed/seed.module.js';
 
 @Module({
   imports: [
@@ -17,7 +18,9 @@ import { CommonModule } from './common/common.module.js';
 
     PokemonModule,
 
-    CommonModule
+    CommonModule,
+
+    SeedModule
   ],
 })
 export class AppModule {}
