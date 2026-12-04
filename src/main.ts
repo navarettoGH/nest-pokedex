@@ -17,11 +17,16 @@ async function bootstrap() {
       // ! Indicando que la propiedad no debería de existir
       forbidNonWhitelisted: true,
 
+      transform: true,
+
       // ! Excluye los campos undefined
       transformOptions: {
-        exposeUnsetFields: false
-      }    
-    }),
+        exposeUnsetFields: false,
+        enableImplicitConversion: true,
+      },
+
+
+    })
   );
 
   await app.listen(process.env.PORT ?? 3000);
