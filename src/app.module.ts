@@ -33,6 +33,7 @@ import { JoiValidationSchema } from './config/joi.validation.js';
       inject: [ConfigService],
       useFactory: (configService: ConfigService) => ({
         uri: configService.get<string>('MONGODB'),
+//        dbName: 'pokemonsdb',
       }),
     }),
     
