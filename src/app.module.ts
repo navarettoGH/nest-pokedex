@@ -21,7 +21,7 @@ import { JoiValidationSchema } from './config/joi.validation.js';
 
     ServeStaticModule.forRoot({
       rootPath: join(process.cwd(),'public'),
-      exclude: ['/api/(.*)'],
+      exclude: ['/api/{*splat}'],
     }),
 
     // ! Deprecated
